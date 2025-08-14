@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+gradio
+langchain
+langchain-google-genai # Or langchain-openai, etc.
+python-dotenv
